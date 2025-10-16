@@ -1,0 +1,10 @@
+student, assignment, submission status
+Chinemerem, Shell Navigation, not submitted
+Chiagoziem, Git, submitted
+Divine, Shell Navigation, not submitted
+Anissa, Shell Basics, submitted
+Gigi,Shell Navigation, not submitted
+Alice, Git, sumitted
+Kayila, Shell Basics, not submitted
+Chidera, Git, submitted
+Sasha, Shell Navigation, not submitted
